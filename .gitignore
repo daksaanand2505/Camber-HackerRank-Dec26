@@ -1,0 +1,38 @@
+﻿# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Local datasets and generated outputs
+dataset/
+output.csv
+output.candidate.csv
+output_submission_backup.csv
+camber_output.txt
+resolution_audit.txt
+
+# HackerRank submission artifacts
+agent-trace/
+agent-trace.zip
+chat_transcript/
+chat_transcript.zip
+temp_chat_check/
+submission-stage/
+code.zip
+log.txt
+
+# Local experiments
+budget_experiment/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
